@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"features\/demoblaze[1.1:17]","start":1774578528422,"end":1774578530075,"title":"features\/demoblaze[1.1:17] 21:28:48.422-21:28:50.075 Crear nuevo Usuario"},{"id":2,"group":1,"content":"features\/demoblaze[1.2:18]","start":1774578530094,"end":1774578530774,"title":"features\/demoblaze[1.2:18] 21:28:50.094-21:28:50.774 Crear nuevo Usuario"},{"id":3,"group":1,"content":"features\/demoblaze[2.1:30]","start":1774578530790,"end":1774578531419,"title":"features\/demoblaze[2.1:30] 21:28:50.790-21:28:51.419 Creación de usuario existente"},{"id":4,"group":1,"content":"features\/demoblaze[3.1:43]","start":1774578531432,"end":1774578531993,"title":"features\/demoblaze[3.1:43] 21:28:51.432-21:28:51.993 Usuario y Contraseña Correctos"},{"id":5,"group":1,"content":"features\/demoblaze[4.1:55]","start":1774578532010,"end":1774578532709,"title":"features\/demoblaze[4.1:55] 21:28:52.010-21:28:52.709 Usuario y contraseña incorrecto"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

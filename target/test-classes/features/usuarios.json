@@ -1,0 +1,45 @@
+{
+  "validUsers": [
+    {
+      "username": "nuevoUsuario1",
+      "password": "password1234",
+      "description": "Valid user for login test"
+    },
+    {
+      "username": "testuser_201",
+      "password": "SecurePass123",
+      "description": "Additional valid test user"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "username": "Elizabeth",
+      "password": "wrongpassword123",
+      "description": "Wrong password test case"
+    },
+    {
+      "username": "nonexistentuser",
+      "password": "anypassword",
+      "description": "Non-existent user test case"
+    }
+  ],
+  "newUsers": [
+    {
+      "username": "newUser1",
+      "password": "newUser1",
+      "description": "New user for signup test"
+    },
+    {
+      "username": "testuser_202",
+      "password": "TestPass456",
+      "description": "Another new user for signup"
+    }
+  ],
+  "duplicateUsers": [
+    {
+      "username": "nuevoUsuario1",
+      "password": "password1234",
+      "description": "Duplicate user test"
+    }
+  ]
+}
